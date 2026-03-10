@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎰 RifasVenezuela - Tu Suerte Online</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-ticket-alt"></i>
+                <span>RifasVenezuela</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#rifas">Rifas Activas</a></li>
+                <li><a href="#como-funciona">¿Cómo Funciona?</a></li>
+                <li><a href="#ganadores">Ganadores</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="inicio">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">🇻🇪 La Rifa #1 de Venezuela</div>
+            <h1>¡Tu Suerte Está<br><span class="gradient-text">A Un Click!</span></h1>
+            <p>Participa en nuestras rifas con premios increíbles. 10,000 números disponibles por rifa. ¡No dejes pasar tu oportunidad!</p>
+            <div class="hero-buttons">
+                <a href="#rifas" class="btn btn-primary btn-lg pulse-animation">
+                    <i class="fas fa-star"></i> Ver Rifas Activas
+                </a>
+                <a href="#como-funciona" class="btn btn-outline btn-lg">
+                    <i class="fas fa-play-circle"></i> ¿Cómo Funciona?
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="150">0</span>
+                    <span class="stat-label">Rifas Realizadas</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="5000">0</span>
+                    <span class="stat-label">Ganadores Felices</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="50000">0</span>
+                    <span class="stat-label">Participantes</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-ticket ticket-1">🎫 #0042</div>
+            <div class="floating-ticket ticket-2">🎫 #7891</div>
+            <div class="floating-ticket ticket-3">🎫 #3456</div>
+            <div class="lottery-ball ball-1">7</div>
+            <div class="lottery-ball ball-2">3</div>
+            <div class="lottery-ball ball-3">9</div>
+        </div>
+    </section>
+
+    <!-- RIFAS ACTIVAS -->
+    <section class="rifas-section" id="rifas">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">🔥 ¡No te las pierdas!</span>
+                <h2>Rifas <span class="gradient-text">Activas</span></h2>
+                <p>Escoge tu rifa favorita y participa ahora mismo</p>
+            </div>
+
+            <div class="rifas-grid">
+                <!-- RIFA 1 -->
+                <div class="rifa-card featured">
+                    <div class="rifa-badge">⭐ DESTACADA</div>
+                    <div class="rifa-image">
+                        <div class="rifa-icon">🚗</div>
+                        <div class="rifa-overlay">
+                            <span class="price-tag">$5 USD</span>
+                        </div>
+                    </div>
+                    <div class="rifa-content">
+                        <h3>Toyota Corolla 2024</h3>
+                        <p class="rifa-description">Vehículo 0km, full equipo, color a elección del ganador</p>
+                        <div class="rifa-details">
+                            <div class="detail">
+                                <i class="fas fa-ticket-alt"></i>
+                                <span>10,000 números</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-calendar"></i>
+                                <span>Sorteo: 15 Feb 2025</span>
+                            </div>
+                        </div>
+                        <div class="progress-section">
+                            <div class="progress-info">
+                                <span>Vendidos: <strong>6,847</strong>/10,000</span>
+                                <span class="progress-percent">68%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 68%"></div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-block" onclick="openPurchaseModal('Toyota Corolla 2024', 5, 'rifa-001')">
+                            <i class="fas fa-shopping-cart"></i> ¡Comprar Número!
+                        </button>
+                    </div>
+                </div>
+
+                <!-- RIFA 2 -->
+                <div class="rifa-card">
+                    <div class="rifa-badge hot">🔥 POPULAR</div>
+                    <div class="rifa-image">
+                        <div class="rifa-icon">📱</div>
+                        <div class="rifa-overlay">
+                            <span class="price-tag">$2 USD</span>
+                        </div>
+                    </div>
+                    <div class="rifa-content">
+                        <h3>iPhone 15 Pro Max</h3>
+                        <p class="rifa-description">256GB, color Titanio Natural, sellado en caja</p>
+                        <div class="rifa-details">
+                            <div class="detail">
+                                <i class="fas fa-ticket-alt"></i>
+                                <span>10,000 números</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-calendar"></i>
+                                <span>Sorteo: 28 Ene 2025</span>
+                            </div>
+                        </div>
+                        <div class="progress-section">
+                            <div class="progress-info">
+                                <span>Vendidos: <strong>8,234</strong>/10,000</span>
+                                <span class="progress-percent">82%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 82%"></div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-block" onclick="openPurchaseModal('iPhone 15 Pro Max', 2, 'rifa-002')">
+                            <i class="fas fa-shopping-cart"></i> ¡Comprar Número!
+                        </button>
+                    </div>
+                </div>
+
+                <!-- RIFA 3 -->
+                <div class="rifa-card">
+                    <div class="rifa-badge new">✨ NUEVA</div>
+                    <div class="rifa-image">
+                        <div class="rifa-icon">💻</div>
+                        <div class="rifa-overlay">
+                            <span class="price-tag">$3 USD</span>
+                        </div>
+                    </div>
+                    <div class="rifa-content">
+                        <h3>MacBook Pro M3</h3>
+                        <p class="rifa-description">14 pulgadas, 16GB RAM, 512GB SSD, nuevo sellado</p>
+                        <div class="rifa-details">
+                            <div class="detail">
+                                <i class="fas fa-ticket-alt"></i>
+                                <span>10,000 números</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-calendar"></i>
+                                <span>Sorteo: 10 Mar 2025</span>
+                            </div>
+                        </div>
+                        <div class="progress-section">
+                            <div class="progress-info">
+                                <span>Vendidos: <strong>3,120</strong>/10,000</span>
+                                <span class="progress-percent">31%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 31%"></div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-block" onclick="openPurchaseModal('MacBook Pro M3', 3, 'rifa-003')">
+                            <i class="fas fa-shopping-cart"></i> ¡Comprar Número!
+                        </button>
+                    </div>
+                </div>
+
+                <!-- RIFA 4 -->
+                <div class="rifa-card">
+                    <div class="rifa-image">
+                        <div class="rifa-icon">🏍️</div>
+                        <div class="rifa-overlay">
+                            <span class="price-tag">$1 USD</span>
+                        </div>
+                    </div>
+                    <div class="rifa-content">
+                        <h3>Moto Bera 200cc</h3>
+                        <p class="rifa-description">Modelo 2024, 0km, documentos al día</p>
+                        <div class="rifa-details">
+                            <div class="detail">
+                                <i class="fas fa-ticket-alt"></i>
+                                <span>10,000 números</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-calendar"></i>
+                                <span>Sorteo: 5 Feb 2025</span>
+                            </div>
+                        </div>
+                        <div class="progress-section">
+                            <div class="progress-info">
+                                <span>Vendidos: <strong>9,450</strong>/10,000</span>
+                                <span class="progress-percent">94%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 94%"></div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-block" onclick="openPurchaseModal('Moto Bera 200cc', 1, 'rifa-004')">
+                            <i class="fas fa-shopping-cart"></i> ¡Comprar Número!
+                        </button>
+                    </div>
+                </div>
+
+                <!-- RIFA 5 -->
+                <div class="rifa-card">
+                    <div class="rifa-image">
+                        <div class="rifa-icon">🎮</div>
+                        <div class="rifa-overlay">
+                            <span class="price-tag">$1.5 USD</span>
+                        </div>
+                    </div>
+                    <div class="rifa-content">
+                        <h3>PlayStation 5 + 2 Juegos</h3>
+                        <p class="rifa-description">Edición estándar con 2 controles y 2 juegos a elegir</p>
+                        <div class="rifa-details">
+                            <div class="detail">
+                                <i class="fas fa-ticket-alt"></i>
+                                <span>10,000 números</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-calendar"></i>
+                                <span>Sorteo: 20 Feb 2025</span>
+                            </div>
+                        </div>
+                        <div class="progress-section">
+                            <div class="progress-info">
+                                <span>Vendidos: <strong>5,678</strong>/10,000</span>
+                                <span class="progress-percent">57%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 57%"></div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-block" onclick="openPurchaseModal('PlayStation 5 + 2 Juegos', 1.5, 'rifa-005')">
+                            <i class="fas fa-shopping-cart"></i> ¡Comprar Número!
+                        </button>
+                    </div>
+                </div>
+
+                <!-- RIFA 6 -->
+                <div class="rifa-card">
+                    <div class="rifa-badge">💰 ECONÓMICA</div>
+                    <div class="rifa-image">
+                        <div class="rifa-icon">💵</div>
+                        <div class="rifa-overlay">
+                            <span class="price-tag">$0.50 USD</span>
+                        </div>
+                    </div>
+                    <div class="rifa-content">
+                        <h3>$500 USD en Efectivo</h3>
+                        <p class="rifa-description">Premio en efectivo, pago inmediato al ganador</p>
+                        <div class="rifa-details">
+                            <div class="detail">
+                                <i class="fas fa-ticket-alt"></i>
+                                <span>10,000 números</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-calendar"></i>
+                                <span>Sorteo: 1 Feb 2025</span>
+                            </div>
+                        </div>
+                        <div class="progress-section">
+                            <div class="progress-info">
+                                <span>Vendidos: <strong>7,891</strong>/10,000</span>
+                                <span class="progress-percent">79%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 79%"></div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-block" onclick="openPurchaseModal('$500 USD en Efectivo', 0.50, 'rifa-006')">
+                            <i class="fas fa-shopping-cart"></i> ¡Comprar Número!
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CÓMO FUNCIONA -->
+    <section class="how-it-works" id="como-funciona">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">📋 Súper Fácil</span>
+                <h2>¿Cómo <span class="gradient-text">Funciona?</span></h2>
+                <p>En solo 4 simples pasos podrás participar</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">🎯</div>
+                    <h3>Escoge tu Rifa</h3>
+                    <p>Selecciona entre nuestras rifas activas la que más te guste</p>
+                </div>
+                <div class="step-connector"><i class="fas fa-chevron-right"></i></div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">🔢</div>
+                    <h3>Número Aleatorio</h3>
+                    <p>Se genera automáticamente un número aleatorio del 0001 al 10000</p>
+                </div>
+                <div class="step-connector"><i class="fas fa-chevron-right"></i></div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">💳</div>
+                    <h3>Realiza el Pago</h3>
+                    <p>Paga con Pago Móvil, Cripto Binance o PayPal</p>
+                </div>
+                <div class="step-connector"><i class="fas fa-chevron-right"></i></div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">📧</div>
+                    <h3>Recibe tu Ticket</h3>
+                    <p>Tu número y comprobante llegan a tu correo electrónico</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MÉTODOS DE PAGO -->
+    <section class="payment-methods">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">💳 Paga Fácil</span>
+                <h2>Métodos de <span class="gradient-text">Pago</span></h2>
+                <p>Aceptamos los métodos más populares en Venezuela</p>
+            </div>
+            <div class="payment-grid">
+                <div class="payment-card pago-movil">
+                    <div class="payment-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Pago Móvil</h3>
+                    <div class="payment-details">
+                        <p><strong>Banco:</strong> Banesco</p>
+                        <p><strong>Teléfono:</strong> 0412-1234567</p>
+                        <p><strong>Cédula:</strong> V-12345678</p>
+                        <p><strong>RIF:</strong> J-40000000-0</p>
+                    </div>
+                    <div class="payment-note">
+                        <i class="fas fa-info-circle"></i>
+                        Tasa del día según BCV
+                    </div>
+                </div>
+                <div class="payment-card cripto">
+                    <div class="payment-icon">
+                        <i class="fab fa-bitcoin"></i>
+                    </div>
+                    <h3>Cripto Binance</h3>
+                    <div class="payment-details">
+                        <p><strong>Red:</strong> Binance Pay / USDT TRC20</p>
+                        <p><strong>Binance ID:</strong> 123456789</p>
+                        <p><strong>Wallet USDT:</strong></p>
+                        <p class="wallet-address">TXqH8r5gR4...kN9m2</p>
+                    </div>
+                    <div class="payment-note">
+                        <i class="fas fa-bolt"></i>
+                        Confirmación instantánea
+                    </div>
+                </div>
+                <div class="payment-card paypal">
+                    <div class="payment-icon">
+                        <i class="fab fa-paypal"></i>
+                    </div>
+                    <h3>PayPal</h3>
+                    <div class="payment-details">
+                        <p><strong>Correo PayPal:</strong></p>
+                        <p>pagos@rifasvenezuela.com</p>
+                        <p><strong>Tipo:</strong> Amigos y Familia</p>
+                        <p><strong>Moneda:</strong> USD</p>
+                    </div>
+                    <div class="payment-note">
+                        <i class="fas fa-shield-alt"></i>
+                        Pago seguro garantizado
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GANADORES RECIENTES -->
+    <section class="winners-section" id="ganadores">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">🏆 ¡Ellos Ganaron!</span>
+                <h2>Ganadores <span class="gradient-text">Recientes</span></h2>
+                <p>¡El próximo podrías ser TÚ!</p>
+            </div>
+            <div class="winners-carousel">
+                <div class="winner-card">
+                    <div class="winner-avatar">👨</div>
+                    <div class="winner-info">
+                        <h4>Carlos M.</h4>
+                        <p class="winner-location"><i class="fas fa-map-marker-alt"></i> Caracas</p>
+                        <p class="winner-prize">🏍️ Moto Empire 150cc</p>
+                        <p class="winner-number">Número: <strong>#4521</strong></p>
+                    </div>
+                    <div class="winner-badge">🥇</div>
+                </div>
+                <div class="winner-card">
+                    <div class="winner-avatar">👩</div>
+                    <div class="winner-info">
+                        <h4>María G.</h4>
+                        <p class="winner-location"><i class="fas fa-map-marker-alt"></i> Maracaibo</p>
+                        <p class="winner-prize">📱 Samsung S24 Ultra</p>
+                        <p class="winner-number">Número: <strong>#8903</strong></p>
+                    </div>
+                    <div class="winner-badge">🥇</div>
+                </div>
+                <div class="winner-card">
+                    <div class="winner-avatar">👨</div>
+                    <div class="winner-info">
+                        <h4>José R.</h4>
+                        <p class="winner-location"><i class="fas fa-map-marker-alt"></i> Valencia</p>
+                        <p class="winner-prize">💵 $1,000 USD</p>
+                        <p class="winner-number">Número: <strong>#0156</strong></p>
+                    </div>
+                    <div class="winner-badge">🥇</div>
+                </div>
+                <div class="winner-card">
+                    <div class="winner-avatar">👩</div>
+                    <div class="winner-info">
+                        <h4>Ana P.</h4>
+                        <p class="winner-location"><i class="fas fa-map-marker-alt"></i> Barquisimeto</p>
+                        <p class="winner-prize">💻 Laptop HP Pavilion</p>
+                        <p class="winner-number">Número: <strong>#6742</strong></p>
+                    </div>
+                    <div class="winner-badge">🥇</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VERIFICAR NÚMERO -->
+    <section class="verify-section">
+        <div class="container">
+            <div class="verify-card">
+                <div class="verify-content">
+                    <h2>🔍 Verifica tu Número</h2>
+                    <p>Ingresa tu correo electrónico para consultar tus números activos</p>
+                    <div class="verify-form">
+                        <input type="email" id="verifyEmail" placeholder="tu@correo.com" class="verify-input">
+                        <button class="btn btn-primary" onclick="verifyNumbers()">
+                            <i class="fas fa-search"></i> Verificar
+                        </button>
+                    </div>
+                    <div id="verifyResult" class="verify-result"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact-section" id="contacto">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">📞 Escríbenos</span>
+                <h2>Contác<span class="gradient-text">tanos</span></h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>+58 412-1234567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon instagram">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div>
+                            <h4>Instagram</h4>
+                            <p>@RifasVenezuela</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon telegram">
+                            <i class="fab fa-telegram-plane"></i>
+                        </div>
+                        <div>
+                            <h4>Telegram</h4>
+                            <p>@RifasVenezuela</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon email">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@rifasvenezuela.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" onsubmit="handleContact(event)">
+                        <div class="form-group">
+                            <input type="text" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Tu correo electrónico" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Tu mensaje..." rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-ticket-alt"></i>
+                        <span>RifasVenezuela</span>
+                    </div>
+                    <p>La plataforma de rifas más confiable de Venezuela. Transparencia y premios garantizados.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Enlaces</h4>
+                    <a href="#inicio">Inicio</a>
+                    <a href="#rifas">Rifas Activas</a>
+                    <a href="#como-funciona">Cómo Funciona</a>
+                    <a href="#ganadores">Ganadores</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <a href="#">Términos y Condiciones</a>
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Política de Reembolso</a>
+                    <a href="#">Reglas del Sorteo</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Pagos Aceptados</h4>
+                    <div class="footer-payments">
+                        <span><i class="fas fa-mobile-alt"></i> Pago Móvil</span>
+                        <span><i class="fab fa-bitcoin"></i> Binance / Cripto</span>
+                        <span><i class="fab fa-paypal"></i> PayPal</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 RifasVenezuela. Todos los derechos reservados. 🇻🇪</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DE COMPRA -->
+    <div class="modal-overlay" id="purchaseModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal()">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <!-- Paso 1: Datos -->
+            <div class="modal-step" id="step1">
+                <div class="modal-header">
+                    <div class="modal-icon">🎫</div>
+                    <h2>Comprar Número</h2>
+                    <p id="modalRifaName" class="modal-rifa-name"></p>
+                </div>
+                <div class="modal-body">
+                    <div class="generated-number" id="generatedNumberDisplay">
+                        <span class="number-label">Tu número asignado:</span>
+                        <span class="number-value" id="assignedNumber">----</span>
+                        <button class="btn-regenerate" onclick="regenerateNumber()">
+                            <i class="fas fa-sync-alt"></i> Generar otro
+                        </button>
+                    </div>
+
+                    <div class="ticket-quantity">
+                        <label>Cantidad de números:</label>
+                        <div class="quantity-selector">
+                            <button onclick="changeQuantity(-1)"><i class="fas fa-minus"></i></button>
+                            <span id="ticketQuantity">1</span>
+                            <button onclick="changeQuantity(1)"><i class="fas fa-plus"></i></button>
+                        </div>
+                        <div class="total-display">
+                            Total: <strong>$<span id="totalPrice">0.00</span> USD</strong>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label><i class="fas fa-user"></i> Nombre Completo</label>
+                        <input type="text" id="buyerName" placeholder="Ej: Juan Pérez" required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-envelope"></i> Correo Electrónico</label>
+                        <input type="email" id="buyerEmail" placeholder="tu@correo.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-phone"></i> Teléfono / WhatsApp</label>
+                        <input type="tel" id="buyerPhone" placeholder="0412-1234567" required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-id-card"></i> Cédula</label>
+                        <input type="text" id="buyerCedula" placeholder="V-12345678" required>
+                    </div>
+                    <button class="btn btn-primary btn-block" onclick="goToStep(2)">
+                        Continuar al Pago <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Paso 2: Pago -->
+            <div class="modal-step hidden" id="step2">
+                <div class="modal-header">
+                    <div class="modal-icon">💳</div>
+                    <h2>Método de Pago</h2>
+                    <p>Selecciona cómo deseas pagar</p>
+                </div>
+                <div class="modal-body">
+                    <div class="payment-options">
+                        <div class="payment-option" onclick="selectPayment('pago-movil')" id="opt-pago-movil">
+                            <div class="payment-opt-icon"><i class="fas fa-mobile-alt"></i></div>
+                            <div class="payment-opt-info">
+                                <h4>Pago Móvil</h4>
+                                <p>Transferencia bancaria instantánea</p>
+                            </div>
+                            <div class="payment-opt-check"><i class="fas fa-check-circle"></i></div>
+                        </div>
+                        <div class="payment-option" onclick="selectPayment('cripto')" id="opt-cripto">
+                            <div class="payment-opt-icon crypto"><i class="fab fa-bitcoin"></i></div>
+                            <div class="payment-opt-info">
+                                <h4>Cripto Binance</h4>
+                                <p>USDT / Binance Pay</p>
+                            </div>
+                            <div class="payment-opt-check"><i class="fas fa-check-circle"></i></div>
+                        </div>
+                        <div class="payment-option" onclick="selectPayment('paypal')" id="opt-paypal">
+                            <div class="payment-opt-icon paypal-icon"><i class="fab fa-paypal"></i></div>
+                            <div class="payment-opt-info">
+                                <h4>PayPal</h4>
+                                <p>Pago internacional seguro</p>
+                            </div>
+                            <div class="payment-opt-check"><i class="fas fa-check-circle"></i></div>
+                        </div>
+                    </div>
+
+                    <!-- Detalles de Pago Móvil -->
+                    <div class="payment-detail hidden" id="detail-pago-movil">
+                        <div class="payment-detail-card">
+                            <h4><i class="fas fa-mobile-alt"></i> Datos de Pago Móvil</h4>
+                            <div class="payment-data">
+                                <div class="data-row">
+                                    <span>Banco:</span>
+                                    <strong>Banesco (0134)</strong>
+                                    <button class="copy-btn" onclick="copyText('0134')"><i class="fas fa-copy"></i></button>
+                                </div>
+                                <div class="data-row">
+                                    <span>Teléfono:</span>
+                                    <strong>0412-1234567</strong>
+                                    <button class="copy-btn" onclick="copyText('04121234567')"><i class="fas fa-copy"></i></button>
+                                </div>
+                                <div class="data-row">
+                                    <span>Cédula:</span>
+                                    <strong>V-12345678</strong>
+                                    <button class="copy-btn" onclick="copyText('12345678')"><i class="fas fa-copy"></i></button>
+                                </div>
+                                <div class="data-row highlight">
+                                    <span>Monto Bs:</span>
+                                    <strong id="montoBs">Calculando...</strong>
+                                </div>
+                            </div>
+                            <div class="payment-warning">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                Coloca tu número de rifa como concepto del pago
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Detalles de Cripto -->
+                    <div class="payment-detail hidden" id="detail-cripto">
+                        <div class="payment-detail-card">
+                            <h4><i class="fab fa-bitcoin"></i> Datos Cripto / Binance</h4>
+                            <div class="payment-data">
+                                <div class="data-row">
+                                    <span>Binance Pay ID:</span>
+                                    <strong>123456789</strong>
+                                    <button class="copy-btn" onclick="copyText('123456789')"><i class="fas fa-copy"></i></button>
+                                </div>
+                                <div class="data-row">
+                                    <span>Red USDT:</span>
+                                    <strong>TRC20 (Tron)</strong>
+                                </div>
+                                <div class="data-row">
+                                    <span>Wallet:</span>
+                                    <strong class="small-text">TXqH8r5gR4kN9m2pL7...</strong>
+                                    <button class="copy-btn" onclick="copyText('TXqH8r5gR4kN9m2pL7')"><i class="fas fa-copy"></i></button>
+                                </div>
+                                <div class="data-row highlight">
+                                    <span>Monto USDT:</span>
+                                    <strong id="montoUsdt">$0.00</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Detalles de PayPal -->
+                    <div class="payment-detail hidden" id="detail-paypal">
+                        <div class="payment-detail-card">
+                            <h4><i class="fab fa-paypal"></i> Datos PayPal</h4>
+                            <div class="payment-data">
+                                <div class="data-row">
+                                    <span>Correo PayPal:</span>
+                                    <strong>pagos@rifasvenezuela.com</strong>
+                                    <button class="copy-btn" onclick="copyText('pagos@rifasvenezuela.com')"><i class="fas fa-copy"></i></button>
+                                </div>
+                                <div class="data-row">
+                                    <span>Enviar como:</span>
+                                    <strong>Amigos y Familia</strong>
+                                </div>
+                                <div class="data-row highlight">
+                                    <span>Monto USD:</span>
+                                    <strong id="montoPaypal">$0.00</strong>
+                                </div>
+                            </div>
+                            <div class="payment-warning">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                NO enviar como pago por bienes/servicios
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label><i class="fas fa-receipt"></i> Número de Referencia / Hash</label>
+                        <input type="text" id="paymentRef" placeholder="Ej: 20250120143022">
+                    </div>
+
+                    <div class="form-group">
+                        <label><i class="fas fa-camera"></i> Captura del Pago (opcional)</label>
+                        <div class="file-upload">
+                            <input type="file" id="paymentCapture" accept="image/*">
+                            <div class="file-upload-label">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <span>Arrastra o haz click para subir</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="modal-buttons">
+                        <button class="btn btn-outline" onclick="goToStep(1)">
+                            <i class="fas fa-arrow-left"></i> Volver
+                        </button>
+                        <button class="btn btn-primary" onclick="goToStep(3)">
+                            Confirmar Compra <i class="fas fa-check"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Paso 3: Confirmación -->
+            <div class="modal-step hidden" id="step3">
+                <div class="modal-header">
+                    <div class="success-animation">
+                        <div class="success-circle">
+                            <i class="fas fa-check"></i>
+                        </div>
+                    </div>
+                    <h2>¡Compra Registrada!</h2>
+                    <p>Tu participación ha sido registrada exitosamente</p>
+                </div>
+                <div class="modal-body">
+                    <div class="confirmation-card">
+                        <div class="confirmation-numbers" id="confirmationNumbers">
+                            <!-- Números generados aquí -->
+                        </div>
+                        <div class="confirmation-details">
+                            <div class="conf-row">
+                                <span>Rifa:</span>
+                                <strong id="confRifa"></strong>
+                            </div>
+                            <div class="conf-row">
+                                <span>Nombre:</span>
+                                <strong id="confName"></strong>
+                            </div>
+                            <div class="conf-row">
+                                <span>Email:</span>
+                                <strong id="confEmail"></strong>
+                            </div>
+                            <div class="conf-row">
+                                <span>Total Pagado:</span>
+                                <strong id="confTotal"></strong>
+                            </div>
+                            <div class="conf-row">
+                                <span>Método:</span>
+                                <strong id="confMethod"></strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="email-notice">
+                        <i class="fas fa-envelope"></i>
+                        <p>Hemos enviado un correo a <strong id="confEmailNotice"></strong> con tu(s) número(s) asignado(s) y los detalles de tu compra.</p>
+                    </div>
+                    <div class="verification-notice">
+                        <i class="fas fa-clock"></i>
+                        <p>Tu pago será verificado en un plazo máximo de <strong>2 horas</strong>. Recibirás confirmación por email y WhatsApp.</p>
+                    </div>
+                    <button class="btn btn-primary btn-block" onclick="closeModal()">
+                        <i class="fas fa-thumbs-up"></i> ¡Entendido!
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toast">
+        <div class="toast-icon"><i class="fas fa-check-circle"></i></div>
+        <div class="toast-message" id="toastMessage"></div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
